@@ -48,6 +48,10 @@ python -m streamlit run app.py
 Los datos se organizan en S3 con arquitectura medallion (bronze, plata y oro). Un agente en Amazon Bedrock AgentCore que utiliza el modelo Nova 2 Lite usa un gateway con tres herramientas, una Lambda que consulta el pronóstico y el histórico, una base de conocimiento con el informe y búsqueda web. La app de Streamlit invoca al agente.  
 Todos los códigos utilizados en AWS se encuentran en este repositorio.
 
+## IA convencional vs agente
+
+Un modelo de IA convencional responde con lo que aprendió al momento de ser entrenado y tampoco actúa por su cuenta o utiliza herramientas personalizables. En cambio, el agente decide de forma autónoma qué herramienta usar según la pregunta. En este caso, el agente acude al lambda si la pregunta tiene que ver con pronóstico o datos históricos, si tiene que ver con búsqueda en la web lo hace por sí solo, y si tiene que ver con el contexto o metodología utiliza el knowledge base.
+
 ## Imágenes del modelo funcionando
 
 Las imágenes de cómo se comporta el modelo se encuentran en el archivo images/  
