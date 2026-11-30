@@ -3,7 +3,11 @@ import uuid
 import boto3
 import streamlit as st
 
-client = boto3.client("bedrock-agentcore", region_name="us-east-1")
+client = boto3.client(
+    "bedrock-agentcore", 
+    region_name="us-east-1",
+    aws_access_key_id=st.secrets["aws_access_key_id"],
+    aws_secret_access_key=st.secrets["aws_secret_access_key"])
 
 def preguntar_agente(texto):
     response = client.invoke_harness(
