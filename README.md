@@ -47,3 +47,32 @@ python -m streamlit run app.py
 
 Los datos se organizan en S3 con arquitectura medallion (bronze, plata y oro). Un agente en Amazon Bedrock AgentCore que utiliza el modelo Nova 2 Lite usa un gateway con tres herramientas, una Lambda que consulta el pronóstico y el histórico, una base de conocimiento con el informe y búsqueda web. La app de Streamlit invoca al agente.  
 Todos los códigos utilizados en AWS se encuentran en este repositorio.
+
+## Imágenes del modelo funcionando
+
+Las imágenes de cómo se comporta el modelo se encuentran en el archivo images/  
+
+**Saludo**
+![Saludo](images/general.png)
+-------------  
+**Pronóstico**
+![Pronóstico](images/pronostico.png)
+-------------  
+**Consulta del histórico**
+![Histórico](images/historico.png)
+-------------  
+**Pregunta sobre el informe**
+![Informe](images/informe.png)
+-------------  
+**Explicación desde el contexto del modelo**
+![Contexto](images/contexto.png)
+-------------  
+**Búsqueda web**
+![Web](images/web.png)
+-------------  
+**Pronóstico + búsqueda web**
+![Combinada](images/combinada.png)
+-------------  
+**Fecha fuera del pronóstico**
+![Fuera de rango](images/noRango.png)
+-------------  
